@@ -1,9 +1,23 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.nattapatkatun_cmd.kindee",
+      "sha256_cert_fingerprints": [
+        "65:EC:10:6B:8C:34:8D:0E:A9:B8:16:2A:69:2B:C1:9F:9E:11:76:C0:35:0B:EE:B5:35:54:F7:6B:15:61:B5:94"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nattapatkatun_cmd.folio",
       "sha256_cert_fingerprints": [
         "65:EC:10:6B:8C:34:8D:0E:A9:B8:16:2A:69:2B:C1:9F:9E:11:76:C0:35:0B:EE:B5:35:54:F7:6B:15:61:B5:94"
       ]
